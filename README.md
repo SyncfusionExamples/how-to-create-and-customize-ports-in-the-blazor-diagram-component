@@ -1,6 +1,6 @@
 # How to Create and Customize Ports in the Blazor Diagram Component
 
-A quick start Blazor project that shows how to create and add ports nodes programmatically and dynamically using the [Blazor Diagram](https://www.syncfusion.com/blazor-components/blazor-diagram) component.  This project includes a code snippet to add multiple ports, update port properties dynamically. It also includes a code snippet to customize the appearance and position of the ports, as well as how to connect nodes using ports.
+A quick start Blazor project that shows how to create and add ports nodes programmatically and dynamically using the [Blazor Diagram](https://www.syncfusion.com/diagram-sdk/blazor-diagram) component.  This project includes a code snippet to add multiple ports, update port properties dynamically. It also includes a code snippet to customize the appearance and position of the ports, as well as how to connect nodes using ports.
  
 Refer to the following documentation to learn about the Blazor Diagram component: 
 https://blazor.syncfusion.com/documentation/diagram/ports/ports
@@ -17,4 +17,4 @@ Make sure that you have the compatible versions of [Visual Studio 2022](https://
 ## How to run this application
 To run this application, you need to first clone the `how-to-create-and-customize-ports-in-the-blazor-diagram-component` repository and then open it in Visual Studio 2022. Now, simply build and run your project to view the output.
 
-> Looking for the full Blazor Diagram component overview, features, pricing, and documentation? Visit the [Blazor Diagram](https://www.syncfusion.com/blazor-components/blazor-diagram) page.
+> Looking for the full Blazor Diagram component overview, features, pricing, and documentation? Visit the [Blazor Diagram](https://www.syncfusion.com/diagram-sdk/blazor-diagram) page.
