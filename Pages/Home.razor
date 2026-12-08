@@ -1,4 +1,4 @@
-﻿@page "/"
+@page "/"
 
 @using Syncfusion.Blazor.Buttons
 
@@ -52,7 +52,7 @@
         diagram.BeginUpdate();
         nodes[0].Ports[0].Offset.X = 0;
         nodes[0].Ports[0].Offset.Y = 0;
-        await diagram.EndUpdate();
+        await diagram.EndUpdateAsync();
     }
     protected override void OnInitialized()
     {
